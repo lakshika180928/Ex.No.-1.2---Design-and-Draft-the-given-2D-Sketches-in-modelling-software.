@@ -37,6 +37,7 @@
 
  ## OUTPUT
  ![image](https://github.com/lakshika180928/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/main/Screenshot%202026-11-30%20000659.png)
+ ![image](https://github.com/lakshika180928/Ex.No.-1.2---Design-and-Draft-the-given-2D-Sketches-in-modelling-software./blob/main/edm2.png)
  
  
  ## RESULT
